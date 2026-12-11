@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS SignalCraft — Design to HTML, CSS, JS Code</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="badge">JS</div>
+      <div>
+        <h1>JS SignalCraft</h1>
+        <p>জে এস সিগন্যালক্রাফট • Owner: Zakir</p>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" aria-label="Main Navigation">
+      <button type="button" class="nav-btn active" data-page="builderPage">Design → Code</button>
+      <button type="button" class="nav-btn" data-page="privacyPage">Privacy Policy</button>
+      <button type="button" class="nav-btn" data-page="termsPage">Terms</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Main Page: Design to Code -->
+    <section id="builderPage" class="page active">
+      <div class="notice-banner">
+        <strong>গুরুত্বপূর্ণ তথ্য:</strong> এখানে শুধু <strong>HTML, CSS, JS (JavaScript)</strong> কোড পাওয়া যায়। অন্য জায়গা থেকে আনা ডিজাইনের বিবরণ বা সেকশন এখানে বসিয়ে নিজের কোড তৈরি করুন।
+      </div>
+
+      <div class="layout">
+        <!-- Left: External Design Input & Blocks -->
+        <div class="panel">
+          <h2>১. বাইরের ডিজাইনের তথ্য / সেকশন দিন</h2>
+
+          <div class="field">
+            <label for="extSourceNote">ডিজাইনের সোর্স / রেফারেন্স নোট (ঐচ্ছিক)</label>
+            <input type="text" id="extSourceNote" placeholder="যেমন: অন্য জায়গা থেকে নেওয়া ডার্ক কার্ড ডিজাইন" />
+          </div>
+
+          <div class="field">
+            <label>দ্রুত শুরু করতে রেডি লেআউট</label>
+            <div class="tpl-row">
+              <button type="button" class="btn small tpl-btn" data-tpl="basic">Basic Page</button>
+              <button type="button" class="btn small tpl-btn" data-tpl="cards">Card Layout</button>
+              <button type="button" class="btn small tpl-btn" data-tpl="notice">Notice Box</button>
+            </div>
+          </div>
+
+          <div class="add-bar">
+            <select id="blockType">
+              <option value="hero">Hero Block</option>
+              <option value="card">Card Block</option>
+              <option value="banner">Banner Block</option>
+            </select>
+            <button type="button" id="addBlockBtn" class="btn primary">+ Add</button>
+          </div>
+
+          <div id="blockList" class="block-list"></div>
+        </div>
+
+        <!-- Right: Live Design & HTML / CSS / JS Code -->
+        <div class="panel">
+          <div class="code-note">এখানে শুধু <strong>HTML, CSS, JS (JavaScript)</strong> কোড পাওয়া যায়।</div>
+
+          <div class="toolbar">
+            <div class="tabs">
+              <button type="button" class="tab active" data-target="designView">Preview</button>
+              <button type="button" class="tab" data-target="htmlView">HTML</button>
+              <button type="button" class="tab" data-target="cssView">CSS</button>
+              <button type="button" class="tab" data-target="jsView">JS</button>
+            </div>
+            <button type="button" id="copyCodeBtn" class="btn primary small">Copy HTML/CSS/JS</button>
+          </div>
+
+          <div id="designView" class="pane active">
+            <iframe id="designFrame" title="Design Preview"></iframe>
+          </div>
+
+          <pre id="htmlView" class="pane code-box"></pre>
+          <pre id="cssView" class="pane code-box"></pre>
+          <pre id="jsView" class="pane code-box"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Policy Page -->
+    <section id="privacyPage" class="page">
+      <div class="panel doc-panel">
+        <h2>Privacy Policy</h2>
+        <p>
+          <strong>JS SignalCraft</strong> (মালিকানা: <strong>Zakir</strong>) ব্যবহারকারীর গোপনীয়তাকে সম্মান করে। এই টুলে আপনি যে ডিজাইন টেক্সট, রঙ বা সেকশন লিখবেন, তা মূলত আপনার ব্রাউজারেই কোড তৈরির কাজে ব্যবহৃত হয়। অপ্রয়োজনীয় ব্যক্তিগত তথ্য সংগ্রহ করা হয় না।
+        </p>
+        <p class="muted">
+          থার্ড-পার্টি লিংক বা হোস্টিং প্ল্যাটফর্মে কোড প্রকাশ করলে সেই প্ল্যাটফর্মের নিজস্ব নীতিমালা প্রযোজ্য হবে।
+        </p>
+      </div>
+    </section>
+
+    <!-- Terms Page -->
+    <section id="termsPage" class="page">
+      <div class="panel doc-panel">
+        <h2>Terms &amp; Ownership</h2>
+        <p>
+          এই ওয়েব প্ল্যাটফর্ম ও এর সিস্টেমের মালিকানা <strong>Zakir</strong> এবং <strong>JS SignalCraft</strong>-এর। এই টুলের মাধ্যমে জেনারেট হওয়া <strong>HTML, CSS, এবং JavaScript</strong> কোড ব্যবহারকারী নিজের প্রজেক্টে ব্যবহার করতে পারবেন, তবে টুলটির মূল কাঠামো বা মালিকানার দাবি নকল করা যাবে না।
+        </p>
+        <p class="muted">
+          এখানে শুধু HTML, CSS, JS কোড সরবরাহ করা হয়; ব্যাকএন্ড বা সার্ভার সিকিউরিটির দায়িত্ব ব্যবহারকারীর নিজস্ব ডিপ্লয়মেন্টের ওপর নির্ভর করে।
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>JS SignalCraft</strong> • Owned by <strong>Zakir</strong>
+    </div>
+    <div class="footer-links">
+      <button type="button" class="link-btn" data-page="privacyPage">Privacy Policy</button>
+      <span>•</span>
+      <button type="button" class="link-btn" data-page="termsPage">Terms</button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
